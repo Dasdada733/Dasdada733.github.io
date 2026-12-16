@@ -150,7 +150,6 @@ html[lang="zh-CN"] #about p {line-height: 1.95}
   .degree {font-size: 13pt; text-shadow: none}
   .links {margin-top: 10px; gap: 20px}
   .links a, .links .email {border: none; padding: 0; background: transparent; color: var(--sea); font-size: 10pt}
-  .links a:last-child::after {content: " · Dasdada733"}
   .intro, .topics {display: block}
   .intro {padding: 22px 0}
   #education {padding: 0; border: 0; margin-top: 20px}

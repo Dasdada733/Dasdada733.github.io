@@ -3,7 +3,7 @@ const languageLink = document.getElementById('language');
 
 if (chinese) {
   document.documentElement.lang = 'zh-CN';
-  document.title = '梁熙 XiLiang | 计算机视觉 · 海南大学';
+  document.title = '梁熙 Xi Liang | 计算机视觉 · 海南大学';
   document.querySelector('nav').setAttribute('aria-label', '页面导航');
   document.querySelectorAll('[data-zh]').forEach(element => {
     element.textContent = element.dataset.zh;
